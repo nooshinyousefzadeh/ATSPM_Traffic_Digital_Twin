@@ -1,0 +1,142 @@
+
+
+.dashboard-page {
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.dashboard-header h1 {
+  margin: 0 0 10px 0;
+  font-size: 36px;
+}
+
+.dashboard-header p {
+  margin: 0;
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.dashboard-nav {
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+  padding: 0;
+  margin: 0;
+}
+
+.dashboard-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard-nav li {
+  margin: 0;
+}
+
+.dashboard-nav a {
+  display: block;
+  padding: 16px 24px;
+  color: #333;
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s;
+}
+
+.dashboard-nav a:hover {
+  color: #667eea;
+  border-bottom-color: #667eea;
+}
+
+.dashboard-main {
+  flex: 1;
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.dashboard-main section {
+  background: white;
+  border-radius: 8px;
+  padding: 30px;
+  margin-bottom: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: auto;
+}
+
+.dashboard-footer p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .dashboard-header h1 {
+    font-size: 28px;
+  }
+
+  .dashboard-header p {
+    font-size: 16px;
+  }
+
+  .dashboard-nav ul {
+    flex-direction: column;
+  }
+
+  .dashboard-nav a {
+    border-bottom: none;
+    border-left: 3px solid transparent;
+  }
+
+  .dashboard-nav a:hover {
+    border-left-color: #667eea;
+    border-bottom: none;
+  }
+
+  .dashboard-main {
+    padding: 20px 10px;
+  }
+
+  .dashboard-main section {
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+}
+
+.intersections-section {
+  padding: 0 !important;
+  overflow: visible;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+}
+
+@media (max-width: 768px) {
+  .intersections-section .section-header {
+    padding: 20px 20px 15px 20px;
+  }
+
+  .intersections-section h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+}
